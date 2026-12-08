@@ -1,0 +1,11 @@
+{
+  "pipelineName": "Customer_Load",
+  "activities": [
+    {
+      "name": "Copy Customer Data",
+      "type": "Copy"
+    }
+  ],
+  "source": "ADLS",
+  "target": "Azure SQL"
+}
